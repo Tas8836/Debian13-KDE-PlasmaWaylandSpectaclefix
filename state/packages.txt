@@ -1,0 +1,79 @@
+ii  kde-plasma-desktop                                  5:162                                amd64        KDE Plasma Desktop and minimal set of applications
+ii  kdeplasma-addons-data                               4:6.3.5-1                            all          locale files for kdeplasma-addons
+ii  kwin-common                                         4:6.3.6-1                            amd64        KDE window manager, common files
+ii  kwin-data                                           4:6.3.6-1                            all          KDE window manager data files
+ii  kwin-style-breeze                                   4:6.3.5-1                            amd64        KWin Breeze Style
+ii  kwin-wayland                                        4:6.3.6-1                            amd64        KDE window manager, Wayland version
+ii  kwin-x11                                            4:6.3.6-1                            amd64        KDE window manager, X11 version
+ii  libegl-mesa0:amd64                                  25.0.7-2                             amd64        free implementation of the EGL API -- Mesa vendor library
+ii  libgl1-mesa-dri:amd64                               25.0.7-2                             amd64        free implementation of the OpenGL API -- DRI modules
+ii  libglu1-mesa:amd64                                  9.0.2-1.1+b3                         amd64        Mesa OpenGL utility library (GLU)
+ii  libglu1-mesa-dev:amd64                              9.0.2-1.1+b3                         amd64        Mesa OpenGL utility library -- development files
+ii  libglx-mesa0:amd64                                  25.0.7-2                             amd64        free implementation of the OpenGL API -- GLX vendor library
+ii  libkf5windowsystem-dev                              5.116.0-1                            amd64        development files for kwindowsystem
+ii  libkf6windowsystem-dev                              6.13.0-2                             amd64        development files for kwindowsystem
+ii  libkpipewire-data                                   6.3.6-1                              all          KDE's Pipewire libraries - data files
+ii  libkpipewire6:amd64                                 6.3.6-1                              amd64        KDE's Pipewire libraries - libkpipewire6 library
+ii  libkpipewiredmabuf6:amd64                           6.3.6-1                              amd64        KDE's Pipewire libraries - libkpipewiredmabuf6
+ii  libkpipewirerecord6:amd64                           6.3.6-1                              amd64        KDE's Pipewire libraries - libkpipewirerecord6
+ii  libkwin6                                            4:6.3.6-1                            amd64        KDE window manager library
+ii  libpipewire-0.3-0t64:amd64                          1.4.2-1                              amd64        libraries for the PipeWire multimedia server
+ii  libpipewire-0.3-common                              1.4.2-1                              all          libraries for the PipeWire multimedia server - common files
+ii  libpipewire-0.3-dev:amd64                           1.4.2-1                              amd64        libraries for the PipeWire multimedia server - development
+ii  libpipewire-0.3-modules:amd64                       1.4.2-1                              amd64        libraries for the PipeWire multimedia server - modules
+ii  libplasma-dev                                       6.3.5-1                              amd64        development files for libplasma
+ii  libplasma-geolocation-interface6:amd64              4:6.3.4-1                            amd64        Plasma geolocation library
+ii  libplasma5support-data                              4:6.3.4-1                            all          support components for porting from KF5/Qt5 to KF6/Qt6 - data files
+ii  libplasma5support6:amd64                            4:6.3.4-1                            amd64        support components for porting from KF5/Qt5 to KF6/Qt6 - shared library
+ii  libplasma6:amd64                                    6.3.5-1                              amd64        Plasma Runtime components
+ii  libplasmaactivities-dev                             6.3.4-1                              amd64        core components for the KDE's Activities system - development files
+ii  libplasmaactivities6:amd64                          6.3.4-1                              amd64        core components for the KDE's Activities system - shared library
+ii  libplasmaactivitiesstats1:amd64                     6.3.4-1                              amd64        usage data collected by the activities system
+ii  libplasmaquick6:amd64                               6.3.5-1                              amd64        Plasma Runtime components
+ii  libreoffice-plasma                                  4:25.2.3-2+deb13u2                   all          office productivity suite -- some Plasma integration
+ii  libwireplumber-0.5-0:amd64                          0.5.8-2                              amd64        Shared libraries for WirePlumber
+ii  mesa-libgallium:amd64                               25.0.7-2                             amd64        shared infrastructure for Mesa drivers
+ii  mesa-utils                                          9.0.0-2+b2                           amd64        Miscellaneous Mesa utilities -- symlinks
+ii  mesa-utils-bin:amd64                                9.0.0-2+b2                           amd64        Miscellaneous Mesa utilities -- native applications
+ii  mesa-va-drivers:amd64                               25.0.7-2                             amd64        Mesa VA-API video acceleration drivers
+ii  mesa-vdpau-drivers:amd64                            25.0.7-2                             amd64        Mesa VDPAU video acceleration drivers
+ii  mesa-vulkan-drivers:amd64                           25.0.7-2                             amd64        Mesa Vulkan graphics drivers
+ii  pipewire:amd64                                      1.4.2-1                              amd64        audio and video processing engine multimedia server
+ii  pipewire-bin                                        1.4.2-1                              amd64        PipeWire multimedia server - programs
+ii  pipewire-pulse                                      1.4.2-1                              amd64        PipeWire PulseAudio daemon
+ii  plasma-activities-bin                               6.3.4-1                              amd64        core components for the KDE's Activities system - CLI
+ii  plasma-browser-integration                          6.3.4-2                              amd64        Chromium, Google Chrome, Firefox integration for Plasma (backend)
+ii  plasma-dataengines-addons:amd64                     4:6.3.5-1                            amd64        additional data engines for Plasma
+ii  plasma-desktop                                      4:6.3.6-1                            amd64        Tools and widgets for the desktop
+ii  plasma-desktop-data                                 4:6.3.6-1                            all          Tools and widgets for the desktop data files
+ii  plasma-desktop-doc                                  4:6.3.6-1                            all          Plasma desktop documentation
+ii  plasma-desktoptheme                                 6.3.5-1                              amd64        Plasma Runtime components
+ii  plasma-discover                                     6.3.6-1                              amd64        Discover software management suite
+ii  plasma-discover-backend-fwupd                       6.3.6-1                              amd64        Discover software management suite - fwupd backend
+ii  plasma-discover-common                              6.3.6-1                              all          Discover software manager suite (common data files)
+ii  plasma-disks                                        6.3.4-1                              amd64        Monitor S.M.A.R.T. capable devices for imminent failure in Plasma
+ii  plasma-firewall                                     6.3.4-2                              amd64        Plasma configuration module for firewalls
+ii  plasma-integration                                  6.3.6-1                              amd64        Qt Platform Theme integration plugins for KDE Plasma 6
+ii  plasma-nm                                           4:6.3.4-2                            amd64        Plasma network connections management
+ii  plasma-pa                                           4:6.3.4-1                            amd64        Plasma 6 Volume controller
+ii  plasma-runners-addons:amd64                         4:6.3.5-1                            amd64        additional runners for Plasma 6 and Krunner
+ii  plasma-systemmonitor                                6.3.6-1                              amd64        System monitor for the Plasma desktop
+ii  plasma-thunderbolt                                  6.3.4-1                              amd64        Plasma addons for managing Thunderbolt devices
+ii  plasma-vault                                        6.3.5-1                              amd64        Plasma applet and services for creating encrypted vaults
+ii  plasma-wallpapers-addons:amd64                      4:6.3.5-1                            amd64        additional wallpaper plugins for Plasma 6
+ii  plasma-wayland-protocols                            1.17.0-1                             amd64        Wayland protocols for Plasma
+ii  plasma-welcome                                      6.3.4-1                              amd64        KDE Plasma welcome center
+ii  plasma-widgets-addons                               4:6.3.5-1                            amd64        additional widgets for Plasma 6
+ii  plasma-workspace                                    4:6.3.6-2                            amd64        base for Plasma Desktop, Mobile, and Bigscreen graphical environments
+ii  plasma-workspace-data                               4:6.3.6-2                            all          Plasma Workspace data files
+ii  plasma-workspace-doc                                4:6.3.6-2                            all          Plasma Workspace documentation
+ii  plasma5-integration                                 6.3.6-1                              amd64        Qt Platform Theme integration plugins for KDE Plasma 5
+ii  qml6-module-org-kde-kwindowsystem:amd64             6.13.0-2                             amd64        QML module for kwindowsystem
+ii  qml6-module-org-kde-pipewire:amd64                  6.3.6-1                              amd64        KDE's Pipewire libraries - QML module
+ii  qml6-module-org-kde-plasma-plasma5support:amd64     4:6.3.4-1                            amd64        support components for porting from KF5/Qt5 to KF6/Qt6 - QML module
+ii  webext-plasma-browser-integration                   6.3.4-2                              all          Chromium, Firefox integration for Plasma (web extension component)
+ii  wireplumber                                         0.5.8-2                              amd64        modular session / policy manager for PipeWire
+ii  xdg-desktop-portal                                  1.20.3+ds-1                          amd64        desktop integration portal for Flatpak and Snap
+ii  xdg-desktop-portal-kde                              6.3.5-1                              amd64        backend implementation for xdg-desktop-portal using Qt
+ii  xwayland                                            2:24.1.6-1                           amd64        X server for running X clients under Wayland
+ii  xwaylandvideobridge                                 0.4.0-2+b1                           amd64        XWayland Video Bridge for X11 clients

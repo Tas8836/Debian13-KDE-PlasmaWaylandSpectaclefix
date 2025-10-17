@@ -1,0 +1,3 @@
+/etc/X11/xorg.conf.d.disabled/20-nouveau-noaccel.conf.bak
+/etc/environment.d.disabled/kwin-no-atomic.conf.bak
+/etc/environment.d.disabled/kwin-xrender.conf.bak

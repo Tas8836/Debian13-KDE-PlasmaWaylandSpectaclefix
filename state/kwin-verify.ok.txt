@@ -1,0 +1,50 @@
+=== Session type ===
+XDG_SESSION_TYPE=wayland
+WAYLAND_DISPLAY=wayland-0
+=== Environment (suspect vars must be absent) ===
+=== glxinfo (renderer) ===
+    Max core profile version: 3.3
+    Max compat profile version: 3.3
+    Max GLES1 profile version: 1.1
+    Max GLES[23] profile version: 3.1
+OpenGL vendor string: Mesa
+OpenGL renderer string: NVA5
+OpenGL core profile version string: 3.3 (Core Profile) Mesa 25.0.7-2
+OpenGL core profile shading language version string: 3.30
+OpenGL version string: 3.3 (Compatibility Profile) Mesa 25.0.7-2
+OpenGL shading language version string: 3.30
+OpenGL ES profile version string: OpenGL ES 3.1 Mesa 25.0.7-2
+OpenGL ES profile shading language version string: OpenGL ES GLSL ES 3.10
+=== inxi GPU summary ===
+Graphics:
+  Device-1: NVIDIA GT216M [GeForce GT 330M] vendor: Sony driver: nouveau
+    v: kernel arch: Tesla pcie: speed: 5 GT/s lanes: 16 ports: active: HDMI-A-1
+    off: LVDS-1 empty: VGA-1 bus-ID: 01:00.0 chip-ID: 10de:0a29 temp: 47.0 C
+  Device-2: Suyin Sony Visual Communication Camera driver: uvcvideo
+    type: USB rev: 2.0 speed: 480 Mb/s lanes: 1 bus-ID: 2-1.2:3
+    chip-ID: 064e:2100
+  Display: wayland server: X.org v: 1.21.1.16 with: Xwayland v: 24.1.6
+    compositor: kwin_wayland driver: X: loaded: modesetting unloaded: fbdev,vesa
+    dri: nouveau gpu: nouveau display-ID: 0
+  Monitor-1: HDMI-A-1 model: Samsung Odyssey G95C res: 1920x1080 hz: 60
+    dpi: 55 diag: 1239mm (48.8")
+  Monitor-2: LVDS-1 model: Nvidia Defaul t Flat Panel res: 1920x1080
+    dpi: 135 diag: 412mm (16.2")
+  API: EGL v: 1.5 platforms: device: 0 drv: nouveau device: 1 drv: swrast
+    gbm: drv: nouveau surfaceless: drv: nouveau wayland: drv: nouveau x11:
+    drv: nouveau
+  API: OpenGL v: 4.5 compat-v: 3.3 vendor: mesa v: 25.0.7-2 glx-v: 1.4
+    direct-render: yes renderer: NVA5 device-ID: 10de:0a29 display-ID: :1.0
+  API: Vulkan v: 1.4.309 surfaces: xcb,xlib,wayland device: 0 type: cpu
+    driver: mesa llvmpipe device-ID: 10005:0000
+  Info: Tools: api: clinfo, eglinfo, glxinfo, vulkaninfo
+    de: kscreen-console,kscreen-doctor wl: wayland-info x11: xdriinfo,
+    xdpyinfo, xprop, xrandr
+=== EGL platforms/drivers (eglinfo) ===
+		 (android, gbm, wayland, x11, surfaceless)
+=== KWin Wayland journal tail (EGL/GBM/nouveau/llvmpipe) ===
+=== ScreenShot2 D-Bus object ===
+      └─ /org/kde/KWin/ScreenShot2
+SCREENSHOT2-PRESENT
+=== Spectacle test ===
+spectacle 6.3.5
